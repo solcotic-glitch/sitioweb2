@@ -1,0 +1,80 @@
+body{
+    background-color:·white;
+    color:black;
+}
+.cuadro{
+  width:100px;
+  height:100px;
+  background-color:blue;
+  position:relative;
+  animation: mover 3s infinite;
+}
+@keyframes cambiarcolor{
+  0%{
+    left: 0px;
+    background-color: blue;
+  }
+  50% {
+  left: 200px;
+  background-color:red;
+  }
+   100% {
+     left: 0px;
+     background-color:green;
+  }
+}
+.aparecer{
+  animation: aparecerText 3s ease-in;
+}
+@keyframes aparecerText{
+ from{
+    opacity: 0;
+  }
+  to{
+     opacity: 1;
+  }
+}
+.imgZoom{
+   display:block;
+   margin: 0 auto;
+   animation: zoom 2s infinite alternate;
+ }
+ @keyframes zoom{
+  from{
+     transform: scale(1);
+   }
+   to {
+     transform: scale(1.3);
+  }
+}
+.pelotita{
+  width: 60px;
+  height: 60px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+  animation: recorrido 3s linear infinite;
+}
+
+@keyframes recorrido{
+ 0%{
+    left: 0;
+    bottom:0;
+  }
+  25%{
+     left: 0;
+     bottom: 90%;
+  }
+  50%{
+    left: 90%;
+    bottom: 90%;
+  }
+  75%{
+     left: 90%;
+     bottom: 0;
+  }
+  100%{
+     left: 0;
+     bottom: 0;
+  }
+}
